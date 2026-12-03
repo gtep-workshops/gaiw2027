@@ -31,9 +31,9 @@ Games, Agents and Incentives is a confederated workshop which focuses (obviously
 Over the past two decades, the focus of agent incentives in centralised and decentralised AI systems has increased dramatically. These issues come up when designing preference aggregation mechanisms and markets; computing equilibria and bidding strategies; facilitating cooperation among agents; and fairly dividing resources.
 
 ## Important Dates
-* Submission Deadline: Jan 28, 2026 (AoE)
-* Acceptance Notification: March 11, 2026
-* Camera Ready: April 17, 2026
+* Submission Deadline: Jan 28, 2027 (AoE)
+* Acceptance Notification: March 11, 2027
+* Camera Ready: April 17, 2027
 * AAMAS Conference: May 3 - May 7, 2027
 * GAIW Workshop: May 3 or 4, 2027
 
