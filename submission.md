@@ -5,21 +5,21 @@ published: true
 ---
 
 ## Important Dates
-* Submission Deadline: ~~February 4, 2026~~ **Extended to Feb. 11, 2026** (AoE) ([Link](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/GAIW))
-* Acceptance Notification: March 20, 2026
-* Camera Ready: April 17, 2026
-* AAMAS Conference: May 25 - May 29, 2026
-* GAIW Workshop: May 26, 2026
+* Submission Deadline: Jan 28, 2027 (AoE)
+* Acceptance Notification: March 11, 2027
+* Camera Ready: April 17, 2027
+* AAMAS Conference: May 3 - May 7, 2027
+* GAIW Workshop: May 3 or 4, 2027
 
 
 ## Submission Details
 *Submission Link:* Authors should submit full papers electronically in PDF format. Please submit all papers through the OpenReview [Submission Link](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/GAIW).
 
-This year we are testing a new review structure. Papers will receive standard reviews as usual and will additionally receive several "micro-reviews" which consider the paper summary provided in the structured abstract. As a result, review information will be public after the review period is complete.
+This year we are continuing to test a new review structure. To support efforts in advancing peer review, review information will be public after the review period is complete. Papers will receive standard reviews as usual and will additionally receive several "micro-reviews" which consider the paper summary provided in the structured abstract.
 
 *Formatting Guidelines:* Please format papers according to the AAMAS 2026 format ([Details Link](https://cyprusconferences.org/aamas2026/submission-instructions/)) with the following changes.
 
-1. **NEW for 2026**: Papers are required to include a *structured abstract*. Use the following structure for your abstract. You will also provide this information on the submission page in OpenReview.
+1. **IMPORTANT**: Papers are required to include a *structured abstract*. Use the following structure for your abstract. You will also provide this information on the submission page in OpenReview.
 
     ```
     \begin{abstract}
@@ -48,7 +48,7 @@ This year we are testing a new review structure. Papers will receive standard re
 
     ```
     \setcopyright{rightsretained}
-    \acmConference[GAIW'26]{Appears at the 8th Games, Agents, and Incentives Workshop (GAIW-26). Held as part of the Workshops at the 25th International Conference on Autonomous Agents and Multiagent Systems.}{May 2026}{Paphos, Cyprus}{Armstrong, Curry, Hosseini, Mattei, Tsang, Wąs (Chairs)}
+    \acmConference[GAIW'27]{Appears at the 9th Games, Agents, and Incentives Workshop (GAIW-27). Held as part of the Workshops at the 26th International Conference on Autonomous Agents and Multiagent Systems.}{May 2027}{Hanoi, Vietnam}{Armstrong, Curry, Hosseini, Mattei, Obraztsova, Tsang, Wąs (Chairs)}
     \acmISBN{}
     ```
 
@@ -76,7 +76,7 @@ This year we are testing a new review structure. Papers will receive standard re
 *Anonymity:* We leave the option up to submitters (except for in the case of resubmitted work below) as to whether or not to submit single- or double- anonymous. If you wish to submit single anonymous only (i.e., authors names are revealed), please leave your name(s) on the submission. However, the submission system will be set to not reveal authors information to reviewers within the system.
 -->
 
-*Past Submissions:* In order to strike a balance between new work and work that may have been presented but not widely seen we ask that if authors want to submit published work they do so non-anonymously and clearly indicate when and where the work was published. We will only accept work which has been published in the last calendar year (e.g., IJCAI 2025, NeurIPS 2025, AAAI 2026, and any conference held strictly after Jan 1, 2025).
+*Past Submissions:* In order to strike a balance between new work and work that may have been presented but not widely seen we ask that if authors want to submit published work they do so non-anonymously and clearly indicate when and where the work was published. We will only accept work which has been published in the last calendar year (e.g., IJCAI 2026, NeurIPS 2026, AAAI 2027, and any conference held strictly after Jan 1, 2026).
 
 *Best Presentation Award:* The organizing committee of GAIW will be giving two awards (first-place and runner up) for best paper presentations. The award criteria include the clarity of presentation, the level of engagement, the content, and discussion handling.
 
