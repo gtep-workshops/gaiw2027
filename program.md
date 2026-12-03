@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Program
-published: true
+published: false
 ---
 
-The 8th Games, Agents, and Incentives workshop will be held at AAMAS 2026 in the room **Akamas B**.
+The 9th Games, Agents, and Incentives workshop will be held at AAMAS 2027 in the room **TBD**.
 
 ## Overview
 
