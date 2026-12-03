@@ -17,7 +17,7 @@ published: true
 
 This year we are continuing to test a new review structure. To support efforts in advancing peer review, review information will be public after the review period is complete. Papers will receive standard reviews as usual and will additionally receive several "micro-reviews" which consider the paper summary provided in the structured abstract.
 
-*Formatting Guidelines:* Please format papers according to the AAMAS 2027 format with the following changes.
+*Formatting Guidelines:* Please format papers according to the [AAMAS 2027 format](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/) with the following changes.
 
 1. **IMPORTANT**: Papers are required to include a *structured abstract*. Use the following structure for your abstract. You will also provide this information on the submission page in OpenReview.
 
