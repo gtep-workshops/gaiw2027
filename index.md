@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Welcome to GAIW 2026
-subtitle: A Workshop at AAMAS 2026
+title: Welcome to GAIW 2027
+subtitle: A Workshop at AAMAS 2027
 published: true
 ---
 <p style="text-align:center;"><img src="{{ 'img/kestrel.jpg' | relative_url }}" /></p>
@@ -16,12 +16,12 @@ The full program and all papers will remain available on the [Program](https://p
 Look forward to seeing you all next time!
 -->
 
-<p style="text-align:center;"><img src="{{ 'img/group.jpg' | relative_url }}" /></p>
+<!-- <p style="text-align:center;"><img src="{{ 'img/group.jpg' | relative_url }}" /></p> -->
 
 
 ## About the Games, Agents, and Incentives Workshop
 
-We invite submissions to the 8th iteration of the Games, Agents and Incentives Workshop, co-located with AAMAS 2026 in Paphos, Cyprus.
+We invite submissions to the 9th iteration of the Games, Agents and Incentives Workshop, co-located with AAMAS 2027 in Hanoi, Vietnam.
 
 Games, Agents and Incentives is a confederated workshop which focuses (obviously…) on agents and incentives in AI. In particular on game theory (cooperative and non-cooperative), social choice, and agent-mediated e-commerce aspects of AI systems. The confederated workshop merges multiple workshops that have been associated with AAMAS in the past, which considered different aspects of the general interplay between AI and economics:
 * CoopMAS: Cooperative Games in Multi-agent Systems
@@ -31,16 +31,16 @@ Games, Agents and Incentives is a confederated workshop which focuses (obviously
 Over the past two decades, the focus of agent incentives in centralised and decentralised AI systems has increased dramatically. These issues come up when designing preference aggregation mechanisms and markets; computing equilibria and bidding strategies; facilitating cooperation among agents; and fairly dividing resources.
 
 ## Important Dates
-* Submission Deadline: ~~February 4, 2026~~ **Extended to Feb. 11, 2026** (AoE) ([Link](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/GAIW))
-* Acceptance Notification: March 20, 2026
+* Submission Deadline: Jan 28, 2026 (AoE)
+* Acceptance Notification: March 11, 2026
 * Camera Ready: April 17, 2026
-* AAMAS Conference: May 25 - May 29, 2026
-* GAIW Workshop: May 26, 2026
+* AAMAS Conference: May 3 - May 7, 2027
+* GAIW Workshop: May 3 or 4, 2027
 
 
 ## Important Links:
-* [GAIW 2026 Submission Link](https://openreview.net/group?id=ifaamas.org/AAMAS/2026/Workshop/GAIW)
-* [AAMAS 2026 Conference Website](https://cyprusconferences.org/aamas2026/)
+* [AAMAS 2026 Conference Website](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
+* [8th GAIW Website (2026)](https://gtep-workshops.github.io/gaiw2026/)
 * [7th GAIW Website (2025)](https://preflib.github.io/gaiw2025/)
 * [6th GAIW Website (2024)](https://preflib.github.io/gaiw2024/)
 * [5th GAIW Website (2023)](https://preflib.github.io/gaiw2023/)
