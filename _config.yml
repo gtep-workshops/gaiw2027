@@ -22,7 +22,7 @@ description: GAIW@AAMAS 2027
 navbar-links:
   Welcome to GAIW 2027: "index"
   Submission: "submission"
-  Program: "program"
+  #  Program: "program"
   Organization: "organization"
 
 collections:
