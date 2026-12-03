@@ -39,7 +39,7 @@ Over the past two decades, the focus of agent incentives in centralised and dece
 
 
 ## Important Links:
-* [AAMAS 2026 Conference Website](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
+* [AAMAS 2027 Conference Website](https://warwick.ac.uk/fac/sci/dcs/aamas2027/)
 * [8th GAIW Website (2026)](https://gtep-workshops.github.io/gaiw2026/)
 * [7th GAIW Website (2025)](https://preflib.github.io/gaiw2025/)
 * [6th GAIW Website (2024)](https://preflib.github.io/gaiw2024/)
