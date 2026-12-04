@@ -15,6 +15,8 @@ published: true
 ## Submission Details
 *Submission Link:* Authors should submit full papers electronically in PDF format. Please submit all papers through the OpenReview.
 
+*NEW:* To encourage diversity and avoid hearing from the same people many times through the day the submission form will ask each paper to tentatively specify the presenting author. To decide acceptance between papers of similar quality we will prioritize the choice which will result in more unique speakers and fewer repeated speakers.
+
 This year we are continuing to test a new review structure. To support efforts in advancing peer review, review information will be public after the review period is complete. Papers will receive standard reviews as usual and will additionally receive several "micro-reviews" which consider the paper summary provided in the structured abstract.
 
 *Formatting Guidelines:* Please format papers according to the [AAMAS 2027 format](https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/) with the following changes.
